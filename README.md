@@ -1,7 +1,7 @@
 # Abkühlungslabor
 
 Eine kleine Python-Anwendung für den Workshop zu Git, GitHub und Streamlit. Mit vier Reglern erkunden Sie die Temperaturentwicklung eines Getränks. Das Beispiel benötigt keine hochgeladenen Daten oder Zugangsschlüssel.
-
+Visualisierung von Abkühlungsprozessen
 ## Starten unter Windows
 
 Voraussetzung: Python 3.12 und Git. Im Projektordner in PowerShell:
