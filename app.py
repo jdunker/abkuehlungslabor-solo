@@ -4,7 +4,7 @@ import streamlit as st
 from modell import temperaturverlauf
 
 st.set_page_config(page_title="Abkühlungslabor", page_icon="🌡️")
-st.title("Abkühlungslabor")
+st.title("Mein Abkühlungslabor")
 st.write("Wie verändert sich die Temperatur eines heißen Getränks mit der Zeit?")
 st.caption("Eine vereinfachte Simulation mit konstanter Umgebungstemperatur.")
 
